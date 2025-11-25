@@ -43,11 +43,12 @@
     gap: 2rem;
     margin-right: 3rem;
 }
-li {
+a {
     color: var(--color-banner-text);
     font-weight: bold;
+    text-decoration: none;
 }
-li:hover {
+a:hover {
     color: var(--color-menu-trait);
 }
 
@@ -103,7 +104,7 @@ main {
     color: var(--color-banner-text);
 }
 /*====== SERVICES ======*/
-.services {
+#services {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(6,1fr);
@@ -261,7 +262,7 @@ main {
 
 
 /*========== HEROS ==========*/
-.heros {
+#heros {
     display: grid;
     grid-template-columns: repeat(9, 1fr);
     grid-template-rows: repeat(7,1fr);
@@ -362,7 +363,7 @@ main {
 
 
 /*========== TESTIMONIALS ===========*/
-.testimonials {
+#testimonials {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: repeat(6,1fr);
@@ -438,7 +439,7 @@ main {
 
 
 /*=========== FORMULAIRE "SAUVEZ-MOI" =============*/
-.main_saveMe {
+#main_saveMe {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(4, 1fr);
