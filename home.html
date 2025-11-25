@@ -13,10 +13,10 @@
         <nav class="header_menu">
             <div class="header_navbar">
                 <ul>
-                    <li><a href="#services">Service</a></li>
-                    <li><a href="#heros">Nos Héros</a></li>
-                    <li><a href="#testimonials">Témoignages</a></li>
-                    <li><a href="#main_saveMe">Sauvez-moi !</a></li>
+                    <li><!--<a href="#services">Service</a>-->Service</li>
+                    <li><!--<a href="#heros">Nos Héros</a>-->Nos Héros</li>
+                    <li><!--<a href="#testimonials">Témoignages</a>-->Témoignages</li>
+                    <li><!--<a href="#main_saveMe">Sauvez-moi !</a>-->Sauvez-moi !</li>
                 </ul>
             </div>
         </nav>
@@ -66,55 +66,103 @@
             <article class="cat">
                 <img class="card_img" src="./ressources/images/catastrophic.png">
                     <div class="heros_banner">
-                        <h3 class="heros_name">Cat Astrophic</h3>
+                        <button class="btnName" id="btnCat">Cat Astrophic</button>
                     </div>
-                    <div class="text_banner">
-                        <p>Avec son super ronron, il saura vous réconforter dans n'importe quelle situation.</p>
+                    <div class="popup" id="popupCat">
+                        <div class="popup_content">
+                            <span class="close">&times;</span>
+                            <h3 class="popTitle">Cat Astrophic</h3>
+                            <img class="popImg" src="./ressources/images/catastrophic.png">
+                            <p class="popText">
+                                Avec son super ronron, il saura vous réconforter dans n'importe quelle situation.
+                                Ne contrôle pas tout à fait sa patte droite, et peut être amené à vous mettre une - plus ou moins petite - tape sur la tête.
+                            </p>
+                        </div>
                     </div>
             </article>
             <article class="carotte">
                 <img class="card_img" src="./ressources/images/carotte-woman.png">
                 <div class="heros_banner">
-                        <h3 class="heros_name">Carotte Woman</h3>
+                    <button class="btnName" id="btnCarotte">Carotte Woman</button>
                 </div>
-                <div class="text_banner">
-                        <p>Attention, elle essaiera souvent de vous faire payer plus que le prix convenu avec Heros League. N'acceptez pas.</p>
+                <div class="popup" id="popupCarotte">
+                    <div class="popup_content">
+                        <span class="close">&times;</span>
+                        <h3 class="popTitle">Carotte Woman</h3>
+                        <img class="popImg" src="./ressources/images/carotte-woman.png">
+                        <p class="popText">
+                            Mis à part son apparence de carotte, on ne sait pas bien à quoi elle est forte, mais on va trouver.
+                            Attention, elle essaiera souvent de vous faire payer plus que le prix convenu avec Heros League. N'acceptez pas.
+                        </p>
+                    </div>
                 </div>
             </article>
             <article class="ultra">
                 <img class="card_img" src="./ressources/images/ultraquenarde.png">
                 <div class="heros_banner">
-                        <h3 class="heros_name">Ultraquenarde</h3>
+                    <button class="btnName" id="btnUltra">Ultraquenarde</button>
                 </div>
-                <div class="text_banner">
-                        <p>Vous sort du traquenard… Mais il arrive qu'elle vous entraîne dans un autre.</p>
+                <div class="popup" id="popupUltra">
+                    <div class="popup_content">
+                        <span class="close">&times;</span>
+                        <h3 class="popTitle">Ultraquenarde</h3>
+                        <img class="popImg" src="./ressources/images/ultraquenarde.png">
+                        <p class="popText">
+                            Peut vous sortir de n'importe quel traquenard.
+                            Vous sort du traquenard… Mais il arrive qu'elle vous entraîne dans un autre.
+                        </p>
+                    </div>
                 </div>
             </article>
             <article class="poulpy">
                 <img class="card_img" src="./ressources/images/poulpy.png">
                 <div class="heros_banner">
-                        <h3 class="heros_name">Poulpy</h3>
+                    <button class="btnName" id="btnPoulpy">Poulpy</button>
                 </div>
-                <div class="text_banner">
-                        <p>Un peu collant !!</p>
+                <div class="popup" id="popupPoulpy">
+                    <div class="popup_content">
+                        <span class="close">&times;</span>
+                        <h3 class="popTitle">Poulpy</h3>
+                        <img class="popImg" src="./ressources/images/poulpy.png">
+                        <p class="popText">
+                            Il a des tentacules gigantesques, super pratique pour les déménagements.                
+                            Un peu collant.
+                        </p>
+                    </div>
                 </div>
             </article>
             <article class="clan">
                 <img class="card_img" src="./ressources/images/oran-wu-tang-clan.png">
                 <div class="heros_banner">
-                        <h3 class="heros_name">Oran Wu Tang Clan</h3>
+                    <button class="btnName" id="btnOran">Oran Wu Tang Clan</button>
                 </div>
-                <div class="text_banner">
-                    <p>Un gros singe agile, multi-tâche, qui intervient tout en rappant.</p>
+                <div class="popup" id="popupOran">
+                    <div class="popup_content">
+                        <span class="close">&times;</span>
+                        <h3 class="popTitle">oran-wu-tang-clan</h3>
+                        <img class="popImg" src="./ressources/images/oran-wu-tang-clan.png">
+                        <p class="popText">
+                            Un gros singe agile, multi-tâche, qui intervient tout en rappant.
+                            Peut être amené à vous demander de financer son prochain album, ne pas accepter.
+                        </p>
+                    </div>
                 </div>
             </article>
             <article class="super">
                 <img class="card_img" src="./ressources/images/superime.png">
                 <div class="heros_banner">
-                        <h3 class="heros_name">Superimé</h3>
+                    <button class="btnName" id="btnSuper">Superimé</button>
                 </div>
-                <div class="text_banner">
-                        <p>N'a plus de pouvoir mais refuse de l'admettre, peut être amené à vous raconter des histoires de l'époque où il était encore super.</p>
+                <div class="popup" id="popupSuper">
+                    <div class="popup_content">
+                        <span class="close">&times;</span>
+                        <h3 class="popTitle">Superimé</h3>
+                        <img class="popImg" src="./ressources/images/superime.png">
+                        <p class="popText">
+                            Un feu super-héro qui ne veut pas partir à la retraite.
+                            N'a plus de pouvoir mais refuse de l'admettre, peut être amené à vous raconter des histoires de l'époque où il était encore super.
+                        </p>
+                    </div>
                 </div>
             </article>
             <section class="heros_btn">
@@ -201,5 +249,6 @@
                 <p>© 2024 Heros League. Tous droits réservés.</p>
             </div>
     </footer>
+    <script src="./script.js"></script>
 </body>
 </html>
